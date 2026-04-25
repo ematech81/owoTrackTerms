@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="OwoTrack Terms of Service — Business management app for Nigerian traders." />
+  <title>OwoTrack · Terms of Service</title>
+
+  <style>
+    :root {
+      --green:      #1A6B3C;
+      --green-light:#E8F5E9;
+      --green-mid:  #2D6A4F;
+      --amber:      #F59E0B;
+      --text:       #1C1917;
+      --muted:      #6B7280;
+      --border:     #E5E7EB;
+      --surface:    #F9FAFB;
+      --white:      #ffffff;
+      --radius:     12px;
+      --max-w:      760px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--white);
+    }
+
+    /* ── Nav ── */
+    nav {
+      background: var(--green);
+      padding: 0 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    }
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      font-size: 22px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: -0.4px;
+      text-decoration: none;
+    }
+    .brand span { color: var(--amber); }
+    .nav-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: rgba(255,255,255,0.7);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%);
+      color: #fff;
+      padding: 64px 24px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.05);
+      top: -120px; right: -80px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 200px; height: 200px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.04);
+      bottom: -50px; left: -40px;
+    }
+    .hero-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 72px; height: 72px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.15);
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+    .hero h1 {
+      font-size: clamp(24px, 5vw, 36px);
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+    .hero p {
+      font-size: 15px;
+      color: rgba(255,255,255,0.8);
+      max-width: 480px;
+      margin: 0 auto 24px;
+    }
+    .hero-meta {
+      display: inline-flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      font-size: 12px;
+      color: rgba(255,255,255,0.65);
+    }
+    .hero-meta span {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* ── TOC ── */
+    .toc-wrap {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+    }
+    .toc {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .toc-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 12px;
+    }
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 6px;
+    }
+    .toc a {
+      font-size: 13px;
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 500;
+      padding: 4px 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .toc a:hover { text-decoration: underline; }
+    .toc-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px; height: 20px;
+      border-radius: 6px;
+      background: var(--green-light);
+      color: var(--green);
+      font-size: 10px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* ── Main Content ── */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    .section {
+      margin-bottom: 52px;
+      scroll-margin-top: 80px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid var(--green-light);
+    }
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px; height: 36px;
+      border-radius: 10px;
+      background: var(--green);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.2px;
+    }
+
+    p { margin-bottom: 14px; color: #374151; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      margin: 12px 0 14px 20px;
+      color: #374151;
+    }
+    li { margin-bottom: 6px; }
+    li::marker { color: var(--green); }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 20px 0 8px;
+    }
+
+    strong { color: var(--text); }
+
+    a { color: var(--green); }
+    a:hover { text-decoration: underline; }
+
+    /* Plan table */
+    .plan-table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th {
+      background: var(--green);
+      color: #fff;
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+    }
+    td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      color: #374151;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: var(--surface); }
+
+    /* Callout boxes */
+    .callout {
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin: 16px 0;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .callout-icon { font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+    .callout-body { flex: 1; }
+    .callout-title { font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+    .callout-text  { font-size: 13px; line-height: 1.6; margin: 0; }
+
+    .callout-green  { background: var(--green-light); border-left: 3px solid var(--green); }
+    .callout-green .callout-title { color: var(--green); }
+    .callout-green .callout-text  { color: #15803D; }
+
+    .callout-amber  { background: #FFFBEB; border-left: 3px solid #F59E0B; }
+    .callout-amber .callout-title { color: #92400E; }
+    .callout-amber .callout-text  { color: #78350F; }
+
+    .callout-blue   { background: #EFF6FF; border-left: 3px solid #3B82F6; }
+    .callout-blue .callout-title  { color: #1D4ED8; }
+    .callout-blue .callout-text   { color: #1E40AF; }
+
+    /* Contact card */
+    .contact-card {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%);
+      border-radius: 20px;
+      padding: 32px;
+      color: #fff;
+      text-align: center;
+      margin-top: 48px;
+    }
+    .contact-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; color: #fff; }
+    .contact-card p  { color: rgba(255,255,255,0.8); margin-bottom: 20px; font-size: 14px; }
+    .contact-links   { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    .contact-link:hover { background: rgba(255,255,255,0.25); text-decoration: none; }
+
+    /* Footer */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .footer-inner { max-width: var(--max-w); margin: 0 auto; }
+    .footer-brand { font-size: 18px; font-weight: 900; color: var(--green); margin-bottom: 6px; }
+    .footer-brand span { color: var(--amber); }
+    .footer-text { font-size: 12px; color: var(--muted); }
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .back-to-top:hover { text-decoration: underline; }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+      .hero { padding: 48px 16px 36px; }
+      main  { padding: 32px 16px 60px; }
+      .hero-meta { gap: 12px; }
+      .toc-grid { grid-template-columns: 1fr 1fr; }
+      .contact-card { padding: 24px 20px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Nav -->
+  <nav id="top">
+    <div class="nav-inner">
+      <a href="#" class="brand">Owo<span>Track</span></a>
+      <span class="nav-badge">Terms of Service</span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>Terms of Service</h1>
+    <p>Please read these terms carefully before using OwoTrack. They govern your use of our app and services.</p>
+    <div class="hero-meta">
+      <span>📅 Effective: 1 May 2025</span>
+      <span>🔄 Last updated: 1 May 2025</span>
+      <span>🇳🇬 Governed by Nigerian law</span>
+    </div>
+  </div>
+
+  <!-- Table of Contents -->
+  <div class="toc-wrap">
+    <div class="toc">
+      <div class="toc-title">On this page</div>
+      <div class="toc-grid">
+        <a href="#s1"><span class="toc-num">1</span> Acceptance of Terms</a>
+        <a href="#s2"><span class="toc-num">2</span> Description of Service</a>
+        <a href="#s3"><span class="toc-num">3</span> Eligibility</a>
+        <a href="#s4"><span class="toc-num">4</span> Account Registration</a>
+        <a href="#s5"><span class="toc-num">5</span> Subscription &amp; Payments</a>
+        <a href="#s6"><span class="toc-num">6</span> User Responsibilities</a>
+        <a href="#s7"><span class="toc-num">7</span> Data &amp; Privacy</a>
+        <a href="#s8"><span class="toc-num">8</span> Intellectual Property</a>
+        <a href="#s9"><span class="toc-num">9</span> Offline Functionality</a>
+        <a href="#s10"><span class="toc-num">10</span> Third-Party Services</a>
+        <a href="#s11"><span class="toc-num">11</span> Disclaimers</a>
+        <a href="#s12"><span class="toc-num">12</span> Limitation of Liability</a>
+        <a href="#s13"><span class="toc-num">13</span> Indemnification</a>
+        <a href="#s14"><span class="toc-num">14</span> Termination</a>
+        <a href="#s15"><span class="toc-num">15</span> Governing Law</a>
+        <a href="#s16"><span class="toc-num">16</span> Changes to Terms</a>
+        <a href="#s17"><span class="toc-num">17</span> Contact Us</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+
+    <section class="section" id="s1">
+      <div class="section-header">
+        <span class="section-num">1</span>
+        <h2 class="section-title">Acceptance of Terms</h2>
+      </div>
+      <p>By downloading, installing, or using the OwoTrack mobile application ("App"), you ("User") agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.</p>
+      <p>OwoTrack is operated by <strong>OwoTrack Ltd</strong> ("we", "us", "our"), a company incorporated in Nigeria.</p>
+    </section>
+
+    <section class="section" id="s2">
+      <div class="section-header">
+        <span class="section-num">2</span>
+        <h2 class="section-title">Description of Service</h2>
+      </div>
+      <p>OwoTrack is a business management application designed to help Nigerian small and medium-scale business owners track sales, expenses, inventory, credits (debts), and business performance. The App includes:</p>
+      <ul>
+        <li>Sales recording (voice and manual entry)</li>
+        <li>Inventory and stock management</li>
+        <li>Credit and debt tracking</li>
+        <li>Expense logging and categorization</li>
+        <li>Business reports and analytics</li>
+        <li>AI-powered business insights and advisor</li>
+        <li>WhatsApp payment reminders</li>
+        <li>Data export (PDF reports)</li>
+      </ul>
+    </section>
+
+    <section class="section" id="s3">
+      <div class="section-header">
+        <span class="section-num">3</span>
+        <h2 class="section-title">Eligibility</h2>
+      </div>
+      <p>You must be at least <strong>18 years old</strong> and have a valid Nigerian phone number to use OwoTrack. By using the App, you represent and warrant that you meet these requirements.</p>
+    </section>
+
+    <section class="section" id="s4">
+      <div class="section-header">
+        <span class="section-num">4</span>
+        <h2 class="section-title">Account Registration</h2>
+      </div>
+      <ul>
+        <li>You must register with a valid Nigerian phone number.</li>
+        <li>You are responsible for maintaining the confidentiality of your 4-digit PIN.</li>
+        <li>You are responsible for all activity that occurs under your account.</li>
+        <li>Notify us immediately at <strong>support@owotrack.com</strong> if you suspect unauthorized access to your account.</li>
+        <li>We reserve the right to suspend or terminate accounts that violate these Terms.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="s5">
+      <div class="section-header">
+        <span class="section-num">5</span>
+        <h2 class="section-title">Subscription Plans and Payments</h2>
+      </div>
+
+      <h3>5.1 Plans</h3>
+      <p>OwoTrack offers the following subscription tiers:</p>
+      <div class="plan-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th>Price</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Starter</strong></td>
+              <td>Free</td>
+              <td>Limited features for getting started</td>
+            </tr>
+            <tr>
+              <td><strong>Growth</strong></td>
+              <td>₦3,000/month</td>
+              <td>AI chat, voice entry, and room to grow</td>
+            </tr>
+            <tr>
+              <td><strong>Pro</strong></td>
+              <td>₦5,000/month</td>
+              <td>Unlimited sales, expenses, and credits</td>
+            </tr>
+            <tr>
+              <td><strong>Business</strong></td>
+              <td>₦10,000/month</td>
+              <td>Full access including data export</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-green">
+        <span class="callout-icon">🎁</span>
+        <div class="callout-body">
+          <div class="callout-title">Referral Reward</div>
+          <p class="callout-text">Users who successfully refer 10 friends to OwoTrack earn a free 30-day Growth plan. This reward is one-time only and non-renewable.</p>
+        </div>
+      </div>
+
+      <h3>5.2 Billing</h3>
+      <ul>
+        <li>Subscriptions are billed monthly in Nigerian Naira (₦).</li>
+        <li>Payments are processed securely through Paystack.</li>
+        <li>Subscriptions renew automatically unless cancelled before the renewal date.</li>
+      </ul>
+
+      <h3>5.3 Refunds</h3>
+      <ul>
+        <li>We do not offer refunds for partial months of service.</li>
+        <li>If you experience a billing error, contact us at <strong>support@owotrack.com</strong> within 7 days.</li>
+      </ul>
+
+      <h3>5.4 Changes to Pricing</h3>
+      <p>We reserve the right to change subscription prices. We will give you at least <strong>30 days' notice</strong> before any price change takes effect.</p>
+    </section>
+
+    <section class="section" id="s6">
+      <div class="section-header">
+        <span class="section-num">6</span>
+        <h2 class="section-title">User Responsibilities</h2>
+      </div>
+      <p>You agree to use OwoTrack only for lawful purposes. You agree <strong>not</strong> to:</p>
+      <ul>
+        <li>Use the App for any fraudulent or illegal activity</li>
+        <li>Attempt to reverse-engineer, decompile, or hack the App</li>
+        <li>Upload malicious code, viruses, or harmful content</li>
+        <li>Use the App to record transactions for prohibited goods or services under Nigerian law</li>
+        <li>Share your account credentials with others</li>
+        <li>Misrepresent your identity or business information</li>
+      </ul>
+    </section>
+
+    <section class="section" id="s7">
+      <div class="section-header">
+        <span class="section-num">7</span>
+        <h2 class="section-title">Data and Privacy</h2>
+      </div>
+
+      <h3>7.1 Data You Provide</h3>
+      <p>By using OwoTrack, you provide us with business data including sales records, expense data, inventory information, and customer details. This data is used solely to provide the services described in Section 2.</p>
+
+      <h3>7.2 Data Storage</h3>
+      <ul>
+        <li>Your data is stored securely on our servers and locally on your device for offline access.</li>
+        <li>We use industry-standard encryption to protect your data in transit and at rest.</li>
+      </ul>
+
+      <h3>7.3 Data Sharing</h3>
+      <p>We do not sell your personal or business data to third parties. We may share anonymized, aggregated data for research or product improvement purposes.</p>
+
+      <h3>7.4 AI Features</h3>
+      <div class="callout callout-blue">
+        <span class="callout-icon">🤖</span>
+        <div class="callout-body">
+          <div class="callout-title">How AI uses your data</div>
+          <p class="callout-text">Our AI advisor processes your business data (sales, expenses, trends) to generate insights. This data is sent to our AI processing systems. We do not use your data to train third-party AI models without your explicit consent.</p>
+        </div>
+      </div>
+
+      <h3>7.5 Data Deletion</h3>
+      <p>You may request deletion of your account and all associated data by contacting us at <strong>support@owotrack.com</strong>. We will process deletion requests within <strong>14 business days</strong>.</p>
+    </section>
+
+    <section class="section" id="s8">
+      <div class="section-header">
+        <span class="section-num">8</span>
+        <h2 class="section-title">Intellectual Property</h2>
+      </div>
+      <p>All content, features, and functionality of OwoTrack — including the App design, logo, text, graphics, and code — are the exclusive property of OwoTrack Ltd and are protected by Nigerian and international intellectual property laws.</p>
+      <p>You are granted a limited, non-exclusive, non-transferable license to use the App for your personal business purposes only.</p>
+    </section>
+
+    <section class="section" id="s9">
+      <div class="section-header">
+        <span class="section-num">9</span>
+        <h2 class="section-title">Offline Functionality</h2>
+      </div>
+      <p>OwoTrack is designed to work offline. Data recorded offline will be synchronized with our servers when an internet connection becomes available.</p>
+      <div class="callout callout-amber">
+        <span class="callout-icon">⚠️</span>
+        <div class="callout-body">
+          <div class="callout-title">Important</div>
+          <p class="callout-text">OwoTrack is not liable for any data loss resulting from device failure, corruption, or failure to sync before deletion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="s10">
+      <div class="section-header">
+        <span class="section-num">10</span>
+        <h2 class="section-title">Third-Party Services</h2>
+      </div>
+      <p>OwoTrack integrates with third-party services including:</p>
+      <ul>
+        <li><strong>Paystack</strong> — payment processing</li>
+        <li><strong>Expo / Firebase</strong> — push notifications</li>
+        <li><strong>OpenAI</strong> — AI-powered features</li>
+      </ul>
+      <p>Your use of these integrations is also subject to those third parties' terms and privacy policies. We are not responsible for the conduct of third-party service providers.</p>
+    </section>
+
+    <section class="section" id="s11">
+      <div class="section-header">
+        <span class="section-num">11</span>
+        <h2 class="section-title">Disclaimers</h2>
+      </div>
+
+      <h3>11.1 No Financial Advice</h3>
+      <p>The AI insights and business tips provided by OwoTrack are for <strong>informational purposes only</strong>. They do not constitute financial, legal, or professional advice. Always consult a qualified professional for important business decisions.</p>
+
+      <h3>11.2 Loan Referrals</h3>
+      <p>OwoTrack may display loan eligibility indicators and referral links to lending partners. Loan approval decisions are made solely by the lending partner. OwoTrack does not guarantee loan approval and earns a referral fee when eligible users apply.</p>
+
+      <h3>11.3 Service Availability</h3>
+      <p>We strive for 99.9% uptime but do not guarantee uninterrupted service. We are not liable for losses resulting from downtime, maintenance, or technical issues.</p>
+    </section>
+
+    <section class="section" id="s12">
+      <div class="section-header">
+        <span class="section-num">12</span>
+        <h2 class="section-title">Limitation of Liability</h2>
+      </div>
+      <p>To the maximum extent permitted by Nigerian law, OwoTrack Ltd shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, or business opportunity, arising from your use of or inability to use the App.</p>
+      <p>Our total liability to you for any claim arising from these Terms or your use of the App shall not exceed the total subscription fees you paid to us in the <strong>3 months</strong> preceding the claim.</p>
+    </section>
+
+    <section class="section" id="s13">
+      <div class="section-header">
+        <span class="section-num">13</span>
+        <h2 class="section-title">Indemnification</h2>
+      </div>
+      <p>You agree to indemnify, defend, and hold harmless OwoTrack Ltd and its officers, directors, employees, and agents from any claims, liabilities, damages, losses, or expenses (including legal fees) arising from:</p>
+      <ul>
+        <li>Your use of the App</li>
+        <li>Your violation of these Terms</li>
+        <li>Your violation of any third-party rights</li>
+      </ul>
+    </section>
+
+    <section class="section" id="s14">
+      <div class="section-header">
+        <span class="section-num">14</span>
+        <h2 class="section-title">Termination</h2>
+      </div>
+      <p>We may suspend or terminate your account at any time if you violate these Terms. Upon termination:</p>
+      <ul>
+        <li>Your access to the App will be revoked immediately</li>
+        <li>Your data will be retained for 30 days before deletion, unless you request earlier deletion</li>
+        <li>Outstanding subscription fees remain due</li>
+      </ul>
+      <p>You may terminate your account at any time by contacting <strong>support@owotrack.com</strong>.</p>
+    </section>
+
+    <section class="section" id="s15">
+      <div class="section-header">
+        <span class="section-num">15</span>
+        <h2 class="section-title">Governing Law</h2>
+      </div>
+      <p>These Terms are governed by and construed in accordance with the laws of the <strong>Federal Republic of Nigeria</strong>. Any disputes arising from these Terms shall be subject to the exclusive jurisdiction of the courts of Nigeria.</p>
+    </section>
+
+    <section class="section" id="s16">
+      <div class="section-header">
+        <span class="section-num">16</span>
+        <h2 class="section-title">Changes to These Terms</h2>
+      </div>
+      <p>We may update these Terms from time to time. We will notify you of material changes via:</p>
+      <ul>
+        <li>In-app notification</li>
+        <li>Email (if you have provided one)</li>
+      </ul>
+      <p>Your continued use of the App after changes are notified constitutes your acceptance of the updated Terms. We recommend reviewing these Terms periodically.</p>
+    </section>
+
+    <section class="section" id="s17">
+      <div class="section-header">
+        <span class="section-num">17</span>
+        <h2 class="section-title">Contact Us</h2>
+      </div>
+      <p>If you have any questions about these Terms, please contact us:</p>
+
+      <div class="contact-card">
+        <h3>OwoTrack Ltd</h3>
+        <p>We're here to help. Reach out any time.</p>
+        <div class="contact-links">
+          <a href="mailto:support@owotrack.com" class="contact-link">
+            ✉️ support@owotrack.com
+          </a>
+          <a href="https://owotrack.com" class="contact-link" target="_blank" rel="noopener">
+            🌐 owotrack.com
+          </a>
+        </div>
+        <p style="margin-top:16px;font-size:12px;color:rgba(255,255,255,0.6);">📍 Nigeria</p>
+      </div>
+    </section>
+
+    <p style="text-align:center;font-size:13px;color:var(--muted);padding-top:32px;border-top:1px solid var(--border);margin-top:0;">
+      By using OwoTrack, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.
+    </p>
+
+    <div style="text-align:center;margin-top:20px;">
+      <a href="#top" class="back-to-top">↑ Back to top</a>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">Owo<span>Track</span></div>
+      <p class="footer-text">
+        &copy; 2025 OwoTrack Ltd · All rights reserved ·
+        <a href="mailto:support@owotrack.com">support@owotrack.com</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
